@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+body{
+    background-color:rgb(67, 92, 129);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    align-items: center;
+    gap: 15px;
+    font-family: "Quicksand", sans-serif;
+    flex-direction: column;
+    background-color: rgb(25, 48, 82);
+    height: 700px;
+    width: 400px;
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+    justify-content: center;
+    display: flex;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+
+label{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 40px;
+    background-color: rgb(16, 24, 66);
+    border-radius: 17px;
+    width: 200px;
+    text-align: center;
+}
+
+.resp{
+    background-color: rgb(16, 24, 66);
+    width: 300px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.btn{
+    border-radius: 10px;
+    font-size: 15px;
+}
